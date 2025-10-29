@@ -1,0 +1,752 @@
+body {
+  margin: 0;
+
+  color: var(--text-dark);
+  font-family: var(--font-family);
+}
+
+header {
+      background-color: white;
+    z-index: 100;
+    position: fixed;
+width: -webkit-fill-available;
+height: 98px;
+transform: rotate(0deg);
+opacity: 1;
+
+}
+
+nav {
+  display: flex;
+
+  align-items: center;
+    height: 98px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: #222;
+  font-weight: 500;
+}
+
+.hero {
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+
+button {
+
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+
+
+
+
+
+.group-224{
+    width: 1920;
+height: 98;
+angle: 0 deg;
+opacity: 1;
+
+}
+
+
+/*.logo-link {
+    position: absolute;
+    top: 15px;
+    left: 1765px;
+    display: inline-block;
+    opacity: 1;
+    text-decoration: none; // מבטל קו תחתון אם צריך 
+}*/
+
+.logo {
+    width: 122px;
+    height: 71px;
+    object-fit: cover; /* Crop */
+    transform: rotate(0deg); /* זווית מהפיגמה */
+    display: block;
+}
+
+/* תפריט ניווט */
+.Navigation_menu {
+    display: flex;                 /* מסדר את הפריטים בשורה */
+    justify-content: flex-end;     /* מיישר לימין */
+    gap: 40px;                     /* רווח בין פריטים */
+    list-style: none;              /* מסיר נקודות ברשימה */
+}
+
+.Navigation_menu a {
+    color: #452A7A;
+    text-decoration: none;
+    font-weight: 700;              /* bold */
+    font-size: 21px;
+    line-height: 100%;
+    text-align: right;
+    transition: color 0.3s;        /* אפקט חמוד בעת ריחוף */
+}
+.tools {
+    display: flex;             /* סידור אלמנטים בשורה */
+    justify-content: space-between; /* מרחק שווה בין כל אלמנט */
+    align-items: center;       /* מרכז אנכית את האלמנטים */
+    width: 249px;              /* רוחב כולל */
+    height: 27px;
+    color: #452A7A;
+    position: absolute;
+    left:330px
+}
+
+.language-dropdown {
+    position: relative;
+    display: inline-block;
+
+}
+
+.dropdown-btn {
+    width: 100px;               /* לפי הפיגמה */
+    height: 27px;
+    background-color: #ffffff;
+    font-family: 'Assistant', sans-serif;
+ 
+    border: none;
+    cursor: pointer;
+
+    display: flex;             /* מאפשר סידור אלמנטים בשורה */
+    align-items: center;       /* מרכז אנכית את ה‑SVG והטקסט */
+    justify-content: space-between; /* משאיר רווח בין החץ לטקסט */
+    
+    padding: 0 8px;
+    color: #452A7A;
+    line-height: 27px;         /* מתאם לגובה הכפתור */
+}
+
+
+.dropdown-arrow {
+    font-size: 12px;           /* גודל החץ */
+    display: inline-block;
+    margin-left: 5px;
+}
+
+.dropdown-menu {
+    display: none;              /* מוסתר כברירת מחדל */
+    position: absolute;
+    top: 100%;                  /* מתחת לכפתור */
+    left: 0;
+    background-color: #ffffff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    min-width: 100px;
+    z-index: 100;
+}
+
+.dropdown-menu li a {
+    display: block;
+    padding: 8px 12px;
+    text-decoration: none;
+    font-family: 'Assistant', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.dropdown-menu li a:hover {
+}
+
+/* מראה את הרשימה בעת hover או click */
+.language-dropdown:hover .dropdown-menu {
+    display: block;
+}
+.dropdown-btn svg {
+    display: block;            /* מבטל רווחי baseline */
+    vertical-align: middle;    /* מרכז אנכית */
+    margin-left: 5px;   
+           /* רווח בין הטקסט לחץ */
+           margin-top: 2px;
+}
+.txt_lan{
+       font-weight: 700;
+    font-size: 21px;
+}
+.src_icon{
+    width: 20;
+height: 20;
+top: 39px;
+left: 414px;
+angle: 0 deg;
+opacity: 1;
+
+}
+.mode{
+    width: 22;
+height: 22;
+top: 38px;
+left: 333px;
+angle: 0 deg;
+opacity: 1;
+
+}
+
+
+
+.user-info {
+    position: absolute;
+    left: 0;
+     background: #0AB285;
+     color: #fff;
+    width: 284px;
+    height: 98px;
+    display: flex;
+    justify-content: center;  /* מרכז אופקית את ה-wrapper */
+    align-items: center;      /* מרכז אנכית */
+}
+
+.user-inner {
+    display: flex;            /* מסדר את הטקסט והאייקון בשורה */
+    align-items: center;      /* מרכז אנכית בתוך השורה */
+    gap: 10px;                /* רווח בין הטקסט לאייקון */
+}
+
+.user-name {
+    
+    font-weight: 700;
+    font-size: 21px;
+    line-height: 100%;
+}
+
+.user-icon img {
+    width: 34px;
+    height: 34px;
+}
+.msg{
+  bottom: 30px;
+  background: #452A7A;
+
+}
+.tel{
+      bottom: 131px;
+        background: #0AB285;
+}
+.contact-button {
+  position: fixed;
+  right: 30px;
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  box-shadow: 6px 6px 20px #00000066;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 2;
+    }
+
+    .contact-button:hover {
+      transform: scale(1.05);
+      box-shadow: 8px 8px 25px #00000066;
+    }
+
+    .contact-button i {
+      font-size: 30px;
+      color: white;
+    }
+/* האיקון החיצוני (המסגרת) */
+.border_tel_icon {
+  position: absolute;
+  width: 43px;
+  height: 43px;
+  stroke: white;
+}
+
+/* האיקון הפנימי (הטלפון) */
+.tel_icon {
+  position: relative;
+  width: 24px;
+  height: 22px;
+  stroke: white;
+}
+
+
+/* רקע מלא על כל המסך */
+.hero-section {
+  height: 100vh; /* גובה מסך מלא */
+  background-image: url('../images/image\ 104.webp'); /* תמונת הרקע שלך */
+  background-size: cover; /* ממלאת את כל המסך */
+  background-position: center; /* ממורכזת */
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+    position: relative;
+    top:30px
+
+}
+.hero-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-color: rgba(0, 0, 0, 0.2); /* שחור עם שקיפות */
+  z-index: 0;
+}
+/* התוכן שמופיע על התמונה */
+.hero-content {
+    right: 50px;
+ display: flex
+;
+top: 40px;
+    flex-direction: column;
+    align-items: flex-start;
+      position: relative;
+  z-index: 2;
+  width: 1002;
+height: 266;
+angle: 0 deg;
+opacity: 1;
+gap: 15px;
+
+}
+
+
+.head {
+  display: flex;               /* סדר בשורה אחת */
+  align-items: center;         /* מרכז אנכי */
+  gap: 10px;                   /* ריווח בין האלמנטים */
+  width: 100%;                 
+  height: 40px;
+  background: linear-gradient(270deg, #452A7A 40.05%, rgba(69, 42, 122, 0) 100%);
+  padding: 0 20px;             /* ריווח מהקצוות */
+  box-sizing: border-box;
+  color: white;
+  font-family: Assistant, sans-serif;
+   padding: 0 60px; /* ריווח שמאל וימין */
+
+}
+
+.stop_icon {
+  position: relative;          /* מאפשר למרכז את ה-line בתוך ה-circle */
+  width: 22px;
+  height: 22px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.line {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.circle {
+  width: 100%;
+  height: 100%;
+}
+
+.new_head, .separator, .text {
+  white-space: nowrap;          /* למנוע שבירה של טקסט */
+}
+.test{
+    
+    position: absolute;
+width: -webkit-fill-available;
+height: 40px;
+top: 68px;
+
+
+}
+.new_head{
+    font-weight: 700;
+}
+.slogan{
+
+font-weight: 600;
+font-size: 30px;
+line-height:36px;
+height: 39px;
+margin: 0; 
+}
+.subtitle{
+   
+font-weight: 700;
+font-size: 48px;
+line-height:52px;
+height: 63px;
+margin: 0; 
+}
+.main-title{
+
+font-weight: 700;
+font-size: 60px;
+line-height:64px;
+height: 60px;
+margin: 0; 
+
+}
+.more_detailes {
+  background: rgba(10, 178, 133, 1);
+  width: 201px;
+  height: 50px;
+  border-radius: 6px;
+  display: flex; /* מסדר אלמנטים פנימיים בשורה */
+  align-items: center; /* ממרכז אנכית */
+  justify-content: center; /* ממרכז אופקית */
+  gap: 8px; /* רווח קטן בין הטקסט לחץ */
+  border: none;
+  cursor: pointer;
+      position: relative;
+    top: 15px;
+}
+
+.more_detailes span {
+  font-family: 'Assistant', sans-serif;
+  color: white;
+  font-size: 16px;
+}
+
+.hero-dots {
+  position: absolute;
+  bottom: 20px; /* ריווח מהתחתית */
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 30px; /* ריווח בין הנקודות */
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+background: white;
+  border-radius: 50%;
+}
+
+
+
+.stop-icon-mini {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.stop_icon_dots{
+    height: 30px;
+    width: 30px;
+}.side-menu {
+  position: absolute;
+  top: 190px;
+  left: 0;
+  width: 165px;
+  height: 430px;
+  padding: 20px;
+  background: white;
+  box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+  border-top-right-radius: 6px;
+  border-bottom-right-radius: 6px;
+  z-index: 5;
+  color: #452A7A;
+}
+
+@media (max-width: 768px) {
+  .side-menu {
+    width: 100%;
+    height: auto;
+    padding: 40px 20px;
+    border-radius: 0;
+    box-shadow: none;
+    margin: 0;
+  }
+
+  .menu-header {
+    text-align: center;
+    margin: 0 0 30px 0;
+  }
+
+  .side-menu ul {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    padding: 0;
+  }
+
+  .side-menu li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: auto;
+    border: none;
+    padding: 20px 10px;
+  }
+
+  .side-menu .icon {
+    margin-bottom: 15px;
+    width: 48px;
+    height: 48px;
+  }
+}
+
+.menu-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-top: -40px;     /* לוודא שאין רווח מיותר מלמעלה */
+  padding-top: 10px; /* רווח קטן אם צריך */
+    cursor: pointer;
+  border-bottom: 1px solid rgba(69, 42, 122, 0.2);
+}
+
+.menu-header .title {
+  font-family: 'Assistant', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  font-family: Assistant;
+font-weight: 700;
+font-size: 22px;
+
+line-height: 70px;
+letter-spacing: 0%;
+text-align: right;
+vertical-align: middle;
+
+  
+}
+
+.side-menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display:grid;
+}
+
+.side-menu li {
+   height: 80px; /* גובה קבוע אם רוצים שכל השורות יהיו אחידות */
+  display: flex;
+  align-items: center;
+  gap: 8px; /* רווח בין האייקון לטקסט */
+  padding: 10px 0;
+  font-family: 'Assistant', sans-serif;
+  font-weight: 600;
+  color: rgba(69, 42, 122, 1);
+  cursor: pointer;
+  border-bottom: 1px solid rgba(69, 42, 122, 0.2);
+
+
+
+
+font-weight: 600;
+font-size: 20px;
+leading-trim: NONE;
+line-height: 22px;
+letter-spacing: 0%;
+text-align: right;
+
+}
+
+.side-menu li:last-child {
+  border-bottom: none; /* לא לשים קו אחרי האופציה האחרונה */
+}
+
+
+
+
+.side-menu .icon {
+  flex-shrink: 0;
+}
+/* Section 2 - Features */
+.features-section {
+  width: 100%;
+  padding: 60px 0; /* הסרנו את ה-20px בצדדים כדי שהקוביות יהיו צמודות */
+  text-align: center;
+  box-sizing: border-box; /* חשוב לשמור שה-padding לא ישבור את הרוחב */
+  background: linear-gradient(180deg, #F0EEF4 0%, rgba(255, 255, 255, 0) 51.76%);
+
+}
+
+.section-title {
+  font-weight: 700;
+
+  color: #452A7A;
+
+font-size: 54px;
+line-height: 70px;
+letter-spacing: 0%;
+margin-top: 50px;
+
+}
+
+/* רשת הקוביות */
+.features-grid {
+  display: flex;
+  gap: 0; /* אין רווח בין הקוביות */
+  justify-content: flex-start; /* הקוביות מתחילות מהקצה */
+  flex-wrap: nowrap; /* קוביות בשורה אחת */
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  top:90px;
+  position : relative;
+
+}
+
+/* קוביה בודדת */
+.feature-box {
+  flex: 1;
+  width: 33.333%;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  position: relative; /* בשביל הקו הירוק */
+}
+/* מספר הקוביה */
+.feature-number {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 1; /* או 100% */
+  text-align: right; /* כדי שהמספר יהיה מימין */
+  color: rgba(69, 42, 122, 1);
+  margin-bottom: 10px; /* רווח קטן מהטקסט */
+
+opacity: 0.3;
+top: 1042px;
+left: 1133px;
+
+}
+
+
+
+/* תמונה */
+.feature-image-wrapper {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.feature-image-wrapper img {
+  width: 100%;
+  display: block; /* חשוב כדי שלא יווצר רווח מתמונה */
+}
+
+
+
+/* טקסט מתחת לקוביה */
+.feature-text {
+
+  font-family: Assistant, sans-serif;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1; /* מצמצם רווח בין השורות */
+  text-align: right;
+  color: rgba(69, 42, 122, 1);
+  
+ margin: 0 0 60px 0; /* רווח קטן בין הטקסט לתמונה */
+}
+/* קו מפריד בין הקוביות */
+/* קו מפריד בין הקוביות בצד שמאל */
+.feature-box:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 0; /* עכשיו בצד השמאלי */
+  width: 1px; /* עובי הקו */
+  height: 20%; /* גובה הקו יחסית לקוביה */
+  background-color: rgba(0,0,0,0.1); /* אפור בהיר */
+}
+.feature-number,
+.feature-text {
+  padding-right: 50px; /* דוחף מעט פנימה מימין */
+}
+
+
+
+
+/* עיצוב כל תמונה */
+.image-wrapper {
+  border: 4px solid #fff;
+  border-radius: 6px;
+  overflow: hidden;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

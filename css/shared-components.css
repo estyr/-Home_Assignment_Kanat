@@ -1,0 +1,52 @@
+.button-shared {
+  border-radius: var(--border-radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.button-green {
+  background-color: var(--primary-green);
+  color: var(--white);
+}
+
+.button-purple {
+  background-color: var(--primary-purple);
+  color: var(--white);
+}
+
+/* Common Image Styles */
+.image-wrapper-shared {
+  position: relative;
+  border-radius: var(--border-radius);
+  overflow: hidden;
+}
+
+/* Common Section Title */
+.section-title-shared {
+  font-size: var(--fs-large);
+  font-weight: 700;
+  color: var(--primary-purple);
+  line-height: 1.3;
+  margin: 0;
+}
+
+/* Common Contact Button */
+.contact-button-shared {
+  position: fixed;
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  box-shadow: 6px 6px 20px rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  transition: transform 0.3s ease;
+}
+
+.contact-button-shared:hover {
+  transform: scale(1.05);
+}

@@ -1,0 +1,46 @@
+/* CSS Performance Optimizations */
+
+/* GPU Acceleration for Animations */
+.gpu-accelerated {
+  transform: translateZ(0);
+  backface-visibility: hidden;
+  perspective: 1000;
+}
+
+/* Content Visibility */
+.content-visibility-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: 0 500px;
+}
+
+/* Lazy Loading Images */
+.lazy-load {
+  loading: lazy;
+}
+
+/* Reduce Paint Operations */
+.reduce-paint {
+  transform: translate3d(0, 0, 0);
+  will-change: transform;
+}
+
+/* Efficient Animations */
+.efficient-animation {
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+              opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Print Styles */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  
+  .print-only {
+    display: block !important;
+  }
+  
+  a[href]:after {
+    content: " (" attr(href) ")";
+  }
+}

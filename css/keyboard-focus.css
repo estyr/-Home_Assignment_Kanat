@@ -1,0 +1,104 @@
+/* סגנונות למיקוד מקלדת */
+:focus-visible {
+    outline: 3px solid #452A7A;
+    outline-offset: 2px;
+    border-radius: 4px;
+    box-shadow: 0 0 0 2px white, 0 0 0 4px #452A7A;
+}
+
+/* מניעת הצגת מתאר ברירת מחדל בעת שימוש בעכבר */
+:focus:not(:focus-visible) {
+    outline: none;
+}
+
+/* סגנון למסך קוראים בלבד */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* שיפור נראות כפתור סגירה במיקוד */
+.close-icon:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px white, 0 0 0 4px #452A7A;
+    border-radius: 50%;
+}
+
+/* סידור סדר הטאב */
+.tab-order-wrapper {
+    display: flex;
+    flex-direction: column;
+}
+
+.side-menu {
+    order: 1;
+}
+
+.contact-buttons-wrapper {
+    order: 2;
+    display: flex;
+    gap: 10px;
+}
+
+.hero-section {
+    order: 3;
+}
+
+/* עיצוב כפתורי יצירת קשר */
+.contact-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.contact-button:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px white, 0 0 0 4px #452A7A;
+    border-radius: 50%;
+}
+
+/* סגנונות למיקוד בתפריט צד */
+.side-menu li:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px #452A7A;
+    border-radius: 4px;
+    background-color: rgba(69, 42, 122, 0.1);
+}
+
+.side-menu li {
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.side-menu li:hover {
+    background-color: rgba(69, 42, 122, 0.05);
+}
+
+/* סגנונות לתפריטים בעת ניווט מקלדת */
+.Navigation_menu a:focus-visible {
+    background-color: rgba(69, 42, 122, 0.1);
+}
+
+.dropdown-menu a:focus-visible {
+    background-color: rgba(69, 42, 122, 0.1);
+}
+
+/* שיפור נראות כפתורים במצב מיקוד */
+button:focus-visible {
+    box-shadow: 0 0 0 3px rgba(69, 42, 122, 0.3);
+}
+
+/* שיפור נראות תיבת החיפוש במצב מיקוד */
+.search-container input:focus-visible {
+    border-color: #452A7A;
+    box-shadow: 0 0 0 3px rgba(69, 42, 122, 0.3);
+}

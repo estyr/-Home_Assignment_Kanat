@@ -1,0 +1,70 @@
+:root {
+  /* Colors */
+  --primary-purple: #452A7A;
+  --primary-green: #0AB285;
+  --text-dark: #222;
+  --text-gray: #444444;
+  --white: #FFFFFF;
+
+  /* Typography */
+  --font-family: 'Assistant', sans-serif;
+  
+  /* Font Sizes */
+  --fs-large: 54px;
+  --fs-medium: 36px;
+  --fs-regular: 21px;
+  --fs-small: 16px;
+
+  /* Spacing */
+  --spacing-xs: 10px;
+  --spacing-sm: 20px;
+  --spacing-md: 40px;
+  --spacing-lg: 60px;
+
+  /* Border Radius */
+  --border-radius: 6px;
+}
+
+/* Common Styles */
+body {
+  margin: 0;
+  font-family: var(--font-family);
+  color: var(--text-dark);
+}
+
+/* Common Button Styles */
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  font-family: var(--font-family);
+  transition: opacity 0.3s ease;
+}
+
+.button:hover {
+  opacity: 0.9;
+}
+
+/* Utility Classes */
+.text-right {
+  text-align: right;
+}
+
+.flex {
+  display: flex;
+}
+
+.flex-column {
+  flex-direction: column;
+}
+
+.align-center {
+  align-items: center;
+}
+
+.justify-center {
+  justify-content: center;
+}

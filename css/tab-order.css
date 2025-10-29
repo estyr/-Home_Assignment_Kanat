@@ -1,0 +1,31 @@
+/* שליטה על סדר הטאב באמצעות CSS Flexbox */
+.page-wrapper {
+    display: flex;
+    flex-direction: column;
+}
+
+/* תפריט צד מקבל עדיפות ראשונה */
+.side-menu-wrapper {
+    order: 1;
+}
+
+/* כפתורי יצירת קשר מקבלים עדיפות שניה */
+.contact-buttons-wrapper {
+    order: 2;
+}
+
+/* תוכן ראשי מקבל עדיפות שלישית */
+.main-content-wrapper {
+    order: 3;
+}
+
+/* הסתרת המסגרת של הפוקוס מהכפתורים כאשר לא משתמשים במקלדת */
+.contact-button:focus:not(:focus-visible) {
+    outline: none;
+}
+
+/* הצגת המסגרת של הפוקוס רק כאשר משתמשים במקלדת */
+.contact-button:focus-visible {
+    outline: 2px solid #0078d4;
+    outline-offset: 2px;
+}
